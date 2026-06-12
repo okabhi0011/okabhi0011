@@ -17,10 +17,10 @@
 ## Skills and Tools
 
 ### MERN & Web Development
-![Skills](https://skillicons.dev/icons?i=js,ts,react,redux,nodejs,express,mongodb,html,css,tailwind,bootstrap)
+![Skills](https://skillicons.dev/icons?i=js,ts,react,redux,nodejs,express,mongodb,html,css,bootstrap)
 
 ### Data Analytics
-![Skills](https://skillicons.dev/icons?i=python,mysql,postgres)
+![Skills](https://skillicons.dev/icons?i=python,mysql)
 
 <p align="left">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
@@ -30,7 +30,7 @@
 </p>
 
 ### Tools
-![Skills](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux)
+![Skills](https://skillicons.dev/icons?i=git,github,vscode,postman,docker)
 
 ## I'm Currently Working On:
 
@@ -53,9 +53,6 @@
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=okabhi0011&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=okabhi0011&theme=tokyonight" alt="GitHub Streak" />
