@@ -41,10 +41,10 @@
 ## Let's Get In Touch 📫
 
 <p align="left">
-  <a href="mailto:YOUR-EMAIL@gmail.com">
+  <a href="mailto:workk.abhinandan@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/">
+  <a href="https://www.linkedin.com/in/okabhi0011/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
